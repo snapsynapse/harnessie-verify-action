@@ -2,3 +2,20 @@ __pycache__/
 *.pyc
 .DS_Store
 verify-reports/
+
+# --- baseline additions (automated audit 2026-12-10) ---
+.env
+.env.*
+.vercel/
+node_modules/
+.vscode/
+.idea/
+dist/
+build/
+.venv/
+venv/
+.claude/
+handoffs/
+working/
+.playwright-mcp/
+.search-evidence-private/
