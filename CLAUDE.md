@@ -1,5 +1,9 @@
 # CLAUDE.md
 
+Project status: WIP (repostatus.org), as of 2026-12-14.
+
+Development is ongoing and the Action has not reached v1.0. Sam confirmed WIP on December 14, 2026, superseding the December 10 Suspended badge proposal.
+
 Agent guidance for working in this repo.
 
 ## Purpose

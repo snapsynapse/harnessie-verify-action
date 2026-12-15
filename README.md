@@ -1,5 +1,7 @@
 # harnessie-verify-action
 
+[![Project Status: WIP](https://repostatus.org/badges/latest/wip.svg)](https://repostatus.org/#wip)
+
 Claim-by-claim verification of pull requests, as a merge gate. The PR body is treated as claims to test, never as evidence: your deterministic checks run first (sandboxed, exit codes only), then a fresh-context verifier model that never sees the author's narrative tests each claim against the actual artifacts. Fail-closed: 0 verified, 1 failed, 2 cannot-verify, and cannot-verify fails the job by default because unverified is not passed.
 
 Reviewers opine. This adjudicates.
