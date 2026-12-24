@@ -47,7 +47,8 @@ exactly in any new content.
 
 ## Current status
 
-Version `0.2.4` sets the default Harnessie pin to 1.5.1. The seven original
+The 0.2.5 candidate updates the default Harnessie pin from 1.5.1 to 1.6.0.
+The seven original
 offline fixture jobs and both missing executable cases must pass against the
 published core on the release commit before release tags advance.
 Automatic sandbox setup runs only on GitHub-hosted Linux.

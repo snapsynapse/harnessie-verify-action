@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.2.5 (unreleased)
+
+- Update the default Harnessie version from 1.5.1 to 1.6.0. Action inputs, outputs and verdict handling remain unchanged.
+
 ## 0.2.4 (2026-11-19)
 
 - Pin Harnessie 1.5.1. Map checks blocked before launch to `CANNOT_VERIFY` and checks that launch and fail to `FAILED`. Cover missing executables in default and advisory modes.

@@ -26,7 +26,7 @@ It is a thin wrapper pinning a tested version of the `harnessie verify` CLI
   `shell: bash` + Python one-liners.
 - Runtime dependency: `harnessie` Python package, installed via `pip` at
   action-run time, version pinned by the `harnessie-version` input (default
-  `1.5.1` for 0.2.4; check `action.yml` for current pin).
+  `1.6.0` for the 0.2.5 candidate; check `action.yml` for current pin).
 - Sandbox backends on Linux runners: bubblewrap, firejail, or docker (fail
   closed to CANNOT_VERIFY if none is admitted).
 - CI: GitHub Actions (`.github/workflows/ci.yml`), fully offline via a mock
@@ -89,7 +89,7 @@ There is no build step. Per `README.md` and `.github/workflows/ci.yml`:
 
 ## Current state
 
-- Version: `0.2.4`, default core pin `1.5.1`.
+- Unreleased candidate 0.2.5 defaults to Harnessie 1.6.0. Published 0.2.4 pins 1.5.1.
 - Retain the seven original fixture jobs and both missing executable cases.
   Advance release tags only after CI passes on the release commit.
   Inputs, outputs and the fail-closed verdict contract remain unchanged.
