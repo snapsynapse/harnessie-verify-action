@@ -1,6 +1,6 @@
 # Changelog
 
-## 0.2.5 (unreleased)
+## 0.2.5 (2026-12-24)
 
 - Update the default Harnessie version from 1.5.1 to 1.6.0. Action inputs, outputs and verdict handling remain unchanged.
 

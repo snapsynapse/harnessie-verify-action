@@ -10,7 +10,7 @@ Powered by [`harnessie verify`](https://harnessie.com/) (Apache-2.0). The action
 
 ## Quickstart (the safe pattern)
 
-The published Action 0.2.4 (`@v0`) defaults to Harnessie 1.5.1. The unreleased 0.2.5 candidate defaults to Harnessie 1.6.0. A check blocked before launch reports `CANNOT_VERIFY`. A check that launches and fails or times out reports `FAILED`. Release tags advance after the offline fixtures pass on the release commit.
+Action 0.2.5 defaults to Harnessie 1.6.0. A check blocked before launch reports `CANNOT_VERIFY`. A check that launches and fails or times out reports `FAILED`. Release tags advance after the offline fixtures pass on the release commit.
 
 ```yaml
 name: verify-pr-claims
@@ -68,7 +68,7 @@ Generate the bundle and its evidence in an earlier step outside the checkout, af
 | `stage-diff` | `true` | In criteria mode, write the PR diff to `PR.diff` so change-surface claims are checkable. Needs `fetch-depth: 0`. Bundle mode always skips this write because the bundle owns its content-addressed diff and exact dirty-state claim. |
 | `fail-on-cannot-verify` | `true` | Exit 2 fails the job. Set `false` for advisory mode; the job passes with a warning stating that nothing was verified. |
 | `report-artifact` | `true` | Upload report.md plus proof files as a workflow artifact. |
-| `harnessie-version` | `1.6.0` (candidate), `1.5.1` (@v0) | The Harnessie release this action version is tested against. Override at your own risk. |
+| `harnessie-version` | `1.6.0` | The Harnessie release this action version is tested against. Override at your own risk. |
 | `max-steps` | `20` | Verifier agent step ceiling. |
 
 Outputs: `verdict` (VERIFIED / FAILED / CANNOT_VERIFY), `exit-code`, `report-path`.

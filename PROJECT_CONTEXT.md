@@ -47,9 +47,8 @@ exactly in any new content.
 
 ## Current status
 
-The 0.2.5 candidate updates the default Harnessie pin from 1.5.1 to 1.6.0.
-The seven original
-offline fixture jobs and both missing executable cases must pass against the
+Version 0.2.5 defaults to Harnessie 1.6.0. The seven original offline fixture
+jobs and both missing executable cases must pass against the
 published core on the release commit before release tags advance.
 Automatic sandbox setup runs only on GitHub-hosted Linux.
 
